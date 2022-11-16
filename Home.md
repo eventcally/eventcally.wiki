@@ -2,5 +2,4 @@
 
 Willkommen. Hier gibt es Informationen zu:
 
-* [[Features]]
-* [[Fragen und Antworten]]
+* [Oveda Dokumentation](https://docs.oveda.de/)
